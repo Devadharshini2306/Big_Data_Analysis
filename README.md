@@ -1,58 +1,70 @@
-"Big Data Analysis using PySpark"
+# Big Data Analysis using PySpark
 
-1. Project Overview:
-->This project demonstrates Big Data Analysis using PySpark on a large dataset.
-->The objective is to efficiently process and analyze data to extract meaningful insights.
+## Project Overview
 
-2. Objectives:
-->Perform data analysis on a large dataset
-->Use PySpark for scalable data processing
-->Generate insights from the dataset
-->Visualize key patterns and trends
+This project demonstrates Big Data Analysis using PySpark on a large dataset.
+The objective is to efficiently process and analyze data to extract meaningful insights.
 
-3. Tools & Technologies:
-->Python
-->PySpark
-->Pandas
-->Matplotlib
-->Google Colab
+## Objectives
 
-4. Dataset:
+* Perform data analysis on a large dataset
+* Use PySpark for scalable data processing
+* Generate insights from the dataset
+* Visualize key patterns and trends
+
+## Tools & Technologies
+
+* Python
+* PySpark
+* Pandas
+* Matplotlib
+* Google Colab
+
+## Dataset
+
 The dataset used in this project contains information about Netflix movies and TV shows, including:
-->Type (Movie/TV Show)
-->Release Year
-->Country
-->Other attributes
 
-5. Steps Performed:
-->Installed and configured PySpark
-->Loaded the dataset into Spark DataFrame
-->Performed data exploration
-->Conducted basic analysis using groupBy and aggregation
-->Converted data to Pandas for visualization
-->Created graphs to understand patterns
-->Derived insights from the analysis
+* Type (Movie/TV Show)
+* Release Year
+* Country
+* Other attributes
 
-6. Key Insights:
-->Netflix contains more Movies than TV Shows
-->Content production increased in recent years
-->Certain countries contribute more content
-->PySpark efficiently handles large datasets
+## Steps Performed
 
-7. Output:
-->Data analysis results
-->Visualizations (graphs)
-->Insights from dataset
+1. Installed and configured PySpark
+2. Loaded the dataset into Spark DataFrame
+3. Performed data exploration
+4. Conducted basic analysis using groupBy and aggregation
+5. Converted data to Pandas for visualization
+6. Created graphs to understand patterns
+7. Derived insights from the analysis
 
-8. Project Structure:
-Task1_BigData_Analysis/
-1. Task1_BigData_Analysis.ipynb
-2. netflix_titles.csv
-3. README.md
+## Key Insights
 
-9. Conclusion:
-->This project shows how PySpark can be used to process and analyze large datasets efficiently.
-->It helps in understanding trends and patterns in data using Big Data tools.
+* Netflix contains more Movies than TV Shows
+* Content production increased in recent years
+* Certain countries contribute more content
+* PySpark efficiently handles large datasets
 
-10. Author:
-Devadharshini V
+## Output
+
+* Data analysis results
+* Visualizations (graphs)
+* Insights from dataset
+
+## Project Structure
+
+Task1_BigData_Analysis:
+
+-> Task1_BigData_Analysis.ipynb
+-> netflix_titles.csv
+-> README.md
+
+## Conclusion
+
+This project shows how PySpark can be used to process and analyze large datasets efficiently.
+It helps in understanding trends and patterns in data using Big Data tools.
+
+## Author
+
+DEVADHARSHINI V
